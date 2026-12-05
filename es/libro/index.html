@@ -481,8 +481,8 @@
             <div class="lead-magnet-box" id="lead-magnet">
                 <div class="lead-magnet-title">Descarga gratis 5 prompts de Gemini para dificultades de aprendizaje (PDF en italiano)</div>
                 <div class="lead-magnet-desc">Adapta un texto para alumnado con dificultades de aprendizaje y necesidades educativas especiales en 10 minutos — desde el navegador, sin instalaciones. PDF gratuito para docentes de apoyo y de aula.</div>
-                <form class="lead-magnet-form" id="lead-magnet-form">
-                    <input type="email" id="lead-magnet-email" placeholder="Tu email" required>
+                <form class="lead-magnet-form" id="lead-magnet-form" action="https://n8n.gianlucademontis.xyz/webhook/newsletter-signup" method="post">
+                    <input type="email" id="lead-magnet-email" name="email" placeholder="Tu email" required>
                     <button type="submit">Consigue el PDF gratis →</button>
                 </form>
                 <p id="lead-magnet-status" style="font-size: 0.85rem; margin-top: 10px; min-height: 1.2em;"></p>
@@ -517,7 +517,7 @@
                     method: 'POST',
                     mode: 'no-cors',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                    body: new URLSearchParams({ email: email, lang: 'es' }).toString()
+                    body: (function () { var d = new URLSearchParams(new FormData(form)); d.set('lang', 'es'); return d.toString(); })()  // include anti-bot fields from nav.js
                 }).catch(function() {});
                 if (window.gtag) gtag('event', 'lead_magnet_download', { content: '5-prompt-gemini-dsa' });
                 status.textContent = 'Registro completado — descarga en curso...';

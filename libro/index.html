@@ -498,8 +498,8 @@
             <div class="lead-magnet-box" id="lead-magnet">
                 <div class="lead-magnet-title">Scarica gratis i 5 Prompt Gemini per DSA</div>
                 <div class="lead-magnet-desc">Adatta un testo per studenti con DSA e BES in 10 minuti — da browser, senza installazioni. PDF gratuito per insegnanti di sostegno e curricolari.</div>
-                <form class="lead-magnet-form" id="lead-magnet-form">
-                    <input type="email" id="lead-magnet-email" placeholder="La tua email" required>
+                <form class="lead-magnet-form" id="lead-magnet-form" action="https://n8n.gianlucademontis.xyz/webhook/newsletter-signup" method="post">
+                    <input type="email" id="lead-magnet-email" name="email" placeholder="La tua email" required>
                     <button type="submit">Scarica il PDF gratis →</button>
                 </form>
                 <p id="lead-magnet-status" style="font-size: 0.85rem; margin-top: 10px; min-height: 1.2em;"></p>
@@ -535,7 +535,7 @@
                     method: 'POST',
                     mode: 'no-cors',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                    body: new URLSearchParams({ email: email }).toString()
+                    body: new URLSearchParams(new FormData(form)).toString()  // include i campi anti-bot di nav.js
                 }).catch(function() {});
                 if (window.gtag) gtag('event', 'lead_magnet_download', { content: '5-prompt-gemini-dsa' });
                 status.textContent = 'Iscrizione registrata — download in corso...';

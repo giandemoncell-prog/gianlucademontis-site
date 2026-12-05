@@ -497,8 +497,8 @@
             <div class="lead-magnet-box" id="lead-magnet">
                 <div class="lead-magnet-title">Download 5 free Gemini prompts for learning disabilities (PDF in Italian)</div>
                 <div class="lead-magnet-desc">Adapt a text for students with learning disabilities and special needs in 10 minutes — from your browser, no installation. Free PDF for special education and classroom teachers.</div>
-                <form class="lead-magnet-form" id="lead-magnet-form">
-                    <input type="email" id="lead-magnet-email" placeholder="Your email" required>
+                <form class="lead-magnet-form" id="lead-magnet-form" action="https://n8n.gianlucademontis.xyz/webhook/newsletter-signup" method="post">
+                    <input type="email" id="lead-magnet-email" name="email" placeholder="Your email" required>
                     <button type="submit">Get the free PDF →</button>
                 </form>
                 <p id="lead-magnet-status" style="font-size: 0.85rem; margin-top: 10px; min-height: 1.2em;"></p>
@@ -532,7 +532,7 @@
                     method: 'POST',
                     mode: 'no-cors',
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                    body: new URLSearchParams({ email: email, lang: 'en' }).toString()
+                    body: (function () { var d = new URLSearchParams(new FormData(form)); d.set('lang', 'en'); return d.toString(); })()  // include anti-bot fields from nav.js
                 }).catch(function() {});
                 if (window.gtag) gtag('event', 'lead_magnet_download', { content: '5-prompt-gemini-dsa' });
                 status.textContent = 'Signed up — download starting...';
