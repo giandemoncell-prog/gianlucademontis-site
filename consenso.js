@@ -30,6 +30,23 @@
         document.head.appendChild(s);
     }
 
+    // Testi del banner nella lingua della pagina (<html lang>, poi percorso /en/ /es/), italiano di base.
+    // La pagina /privacy/ esiste solo in italiano: nelle altre lingue il link lo dice.
+    var TESTI = {
+        it: { msg: 'Uso Google Analytics per contare le visite in forma aggregata. Si attiva solo se accetti.',
+              link: 'Privacy e cookie', no: 'Rifiuta', si: 'Accetta', aria: 'Consenso ai cookie' },
+        en: { msg: 'I use Google Analytics to count visits in aggregate form. It only runs if you accept.',
+              link: 'Privacy and cookies (in Italian)', no: 'Decline', si: 'Accept', aria: 'Cookie consent' },
+        es: { msg: 'Uso Google Analytics para contar las visitas de forma agregada. Solo se activa si aceptas.',
+              link: 'Privacidad y cookies (en italiano)', no: 'Rechazar', si: 'Aceptar', aria: 'Consentimiento de cookies' }
+    };
+    function lingua() {
+        var l = ((document.documentElement && document.documentElement.lang) || '').slice(0, 2).toLowerCase();
+        if (TESTI[l]) return l;
+        var m = location.pathname.match(/^\/(en|es)\//);
+        return m ? m[1] : 'it';
+    }
+
     function chiudi(banner) {
         if (banner && banner.parentNode) banner.parentNode.removeChild(banner);
     }
@@ -40,12 +57,13 @@
         b.id = 'gd-consenso';
         b.setAttribute('role', 'dialog');
         b.setAttribute('aria-live', 'polite');
-        b.setAttribute('aria-label', 'Consenso ai cookie');
+        var t = TESTI[lingua()];
+        b.setAttribute('aria-label', t.aria);
         b.innerHTML =
-            '<p>Uso Google Analytics per contare le visite in forma aggregata. Si attiva solo se accetti. ' +
-            '<a href="/privacy/">Privacy e cookie</a></p>' +
-            '<div><button type="button" data-v="no">Rifiuta</button>' +
-            '<button type="button" data-v="si">Accetta</button></div>';
+            '<p>' + t.msg + ' ' +
+            '<a href="/privacy/">' + t.link + '</a></p>' +
+            '<div><button type="button" data-v="no">' + t.no + '</button>' +
+            '<button type="button" data-v="si">' + t.si + '</button></div>';
         var st = document.createElement('style');
         st.textContent =
             '#gd-consenso{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;' +
