@@ -162,6 +162,9 @@
         .offer-desc { color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem; margin-bottom: 18px; }
         .offer-list { list-style: none; padding: 0; margin: 0 0 20px; }
         .offer-list li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 22px; position: relative; }
+        .offer-proof { font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 16px; }
+        .offer-proof a, .lcm-hero-note a { color: var(--primary-color); }
+        .lcm-hero-note { margin-top: 16px; font-size: 0.85rem; color: var(--text-secondary); }
         .offer-list li::before { content: '✓'; position: absolute; left: 0; color: var(--primary-color); font-weight: 700; }
         .offer-for { font-size: 0.8rem; color: var(--primary-color); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
 
@@ -237,9 +240,10 @@
             <h1 class="lcm-title">Porto l'intelligenza artificiale dentro la tua scuola o la tua azienda</h1>
             <p class="lcm-subtitle">Non demo, non slide generiche. Metodo pratico, testato in classe da docente di sostegno dal 1992 e applicato ad automazioni reali per PMI e PA.</p>
             <div class="lcm-cta-group">
-                <a href="#offerte" class="btn btn-primary">Vedi le offerte</a>
-                <a href="#contatti-form" class="btn btn-secondary">Scrivimi direttamente</a>
+                <a href="#contatti-form" class="btn btn-primary">Prenota 20 minuti gratuiti</a>
+                <a href="#offerte" class="btn btn-secondary">Vedi i tre percorsi</a>
             </div>
+            <p class="lcm-hero-note">Chiamata conoscitiva senza impegno · rispondo personalmente entro 1-2 giorni lavorativi</p>
         </div>
     </section>
 
@@ -255,12 +259,11 @@
                     <div class="offer-title">Formazione AI per docenti e istituti</div>
                     <div class="offer-desc">Percorsi di formazione PNRR su intelligenza artificiale applicata alla didattica, con focus su inclusione (DSA/BES) e sugli obblighi del Piano d'Istituto per l'IA (PUIA) introdotti dall'AI Act.</div>
                     <ul class="offer-list">
-                        <li>Workshop pratici, non solo teoria: si esce con materiali pronti all'uso</li>
-                        <li>Metodo "Profilo Studente" per adattare contenuti con AI (Gemini, NotebookLM)</li>
-                        <li>Supporto alla stesura del PUIA d'istituto</li>
+                        <li>Workshop pratici: si esce con materiali pronti all'uso</li>
+                        <li>Supporto alla stesura del PUIA d'istituto (<a href="/blog/ai-act-puia-sostegno-2026.html" style="color: var(--primary-color);">obblighi AI Act</a>)</li>
                         <li>Rendicontabile con Carta del Docente / fondi PNRR</li>
                     </ul>
-                    <p style="font-size:0.85rem; color: var(--text-secondary); margin-bottom:16px;">Approfondisci gli obblighi PUIA/AI Act nel mio <a href="/blog/ai-act-puia-sostegno-2026.html" style="color: var(--primary-color);">articolo dedicato</a>.</p>
+                    <p class="offer-proof">In pratica: il metodo del libro <a href="/libro/">«AI e DSA»</a> e il <a href="https://generatore-dsa.streamlit.app" target="_blank" rel="noopener">generatore gratuito di materiali</a>, che puoi provare subito.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Richiedi info per la scuola</a>
                 </div>
                 <div class="offer-card">
@@ -270,10 +273,10 @@
                     <div class="offer-desc">Audit dei processi ripetitivi e implementazione di automazioni concrete (n8n, AI generativa) — la stessa infrastruttura con cui gestisco in autonomia più progetti editoriali e social in produzione ogni giorno.</div>
                     <ul class="offer-list">
                         <li>Audit iniziale: dove l'automazione fa risparmiare tempo reale</li>
-                        <li>Implementazione workflow (n8n, API AI, notifiche)</li>
-                        <li>Formazione del team per l'autonomia dopo la consegna</li>
+                        <li>Implementazione dei workflow e formazione del team per l'autonomia</li>
                         <li>Adatto a PMI e uffici PA con risorse IT limitate</li>
                     </ul>
+                    <p class="offer-proof">In pratica: il <a href="/blog/caso-studio-automazione-ia-sei-mesi.html">caso studio</a> del sistema che ogni giorno gestisce i miei progetti, con numeri e guasti veri.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Richiedi un audit</a>
                 </div>
                 <div class="offer-card">
@@ -283,10 +286,10 @@
                     <div class="offer-desc">Metto l'intelligenza artificiale sul tuo computer, non nel cloud di qualcun altro. Installo e configuro modelli AI open-source che girano in locale: zero abbonamenti mensili, zero dati inviati a server esterni, funziona anche offline.</div>
                     <ul class="offer-list">
                         <li>Scelta del modello giusto per il tuo hardware, anche PC non recentissimi</li>
-                        <li>Configurazione completa: chat, scrittura, assistenza al codice, tutto in locale</li>
-                        <li>Ideale per chi tratta dati sensibili (studi legali, medici, commercialisti): nessun dato lascia il tuo dispositivo</li>
-                        <li>Formazione pratica per usarla in autonomia dopo l'installazione</li>
+                        <li>Chat, scrittura e assistenza al codice, tutto in locale, con formazione all'uso</li>
+                        <li>Ideale per chi tratta dati sensibili (studi legali, medici, commercialisti)</li>
                     </ul>
+                    <p class="offer-proof">In pratica: la mia <a href="/blog/ollama-locale-generatore-dsa.html">guida all'IA locale con Ollama</a>, la stessa configurazione che uso ogni giorno.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Richiedi la tua IA locale</a>
                 </div>
             </div>
@@ -384,13 +387,13 @@
     <!-- Form contatti -->
     <section class="lcm-form-section" id="contatti-form">
         <div class="container">
-            <h2 class="section-title">Scrivimi</h2>
-            <p class="intro-text" style="margin-bottom:0;">Rispondo personalmente entro 1-2 giorni lavorativi.</p>
+            <h2 class="section-title">Prenota la chiamata gratuita</h2>
+            <p class="intro-text" style="margin-bottom:0;">Bastano email e due righe sul tuo caso: ti rispondo entro 1-2 giorni lavorativi per fissare 20 minuti, senza impegno.</p>
             <div class="lcm-form-box">
                 <form id="lcm-contact-form">
                     <div class="lcm-form-row">
-                        <label for="lcm-tipo">Tipo di richiesta</label>
-                        <select id="lcm-tipo" name="tipo" required>
+                        <label for="lcm-tipo">Tipo di richiesta (opzionale)</label>
+                        <select id="lcm-tipo" name="tipo">
                             <option value="">Seleziona...</option>
                             <option value="Formazione scuola">Formazione per la mia scuola</option>
                             <option value="Consulenza PMI/PA">Consulenza AI per la mia azienda/PA</option>
@@ -399,8 +402,8 @@
                         </select>
                     </div>
                     <div class="lcm-form-row">
-                        <label for="lcm-nome">Nome</label>
-                        <input type="text" id="lcm-nome" name="nome" required>
+                        <label for="lcm-nome">Nome (opzionale)</label>
+                        <input type="text" id="lcm-nome" name="nome">
                     </div>
                     <div class="lcm-form-row">
                         <label for="lcm-email">Email</label>
@@ -411,10 +414,10 @@
                         <input type="tel" id="lcm-telefono" name="telefono">
                     </div>
                     <div class="lcm-form-row">
-                        <label for="lcm-messaggio">Il tuo contesto e cosa cerchi</label>
+                        <label for="lcm-messaggio">Di cosa hai bisogno?</label>
                         <textarea id="lcm-messaggio" name="messaggio" required minlength="10"></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary" id="lcm-submit-btn">Invia richiesta</button>
+                    <button type="submit" class="btn btn-primary" id="lcm-submit-btn">Prenota la chiamata</button>
                     <div class="lcm-form-status" id="lcm-form-status"></div>
                 </form>
                 <p class="lcm-privacy">I tuoi dati sono usati solo per risponderti. Nessuna newsletter automatica, nessuna condivisione con terzi.</p>
@@ -441,8 +444,8 @@
                 status.className = 'lcm-form-status';
                 status.textContent = 'Invio in corso...';
 
-                const tipo = document.getElementById('lcm-tipo').value;
-                const nome = document.getElementById('lcm-nome').value;
+                const tipo = document.getElementById('lcm-tipo').value || 'Non specificato';
+                const nome = document.getElementById('lcm-nome').value.trim() || 'Visitatore';
                 const email = document.getElementById('lcm-email').value;
                 const telefono = document.getElementById('lcm-telefono').value || 'Non fornito';
                 const messaggio = document.getElementById('lcm-messaggio').value;
@@ -462,7 +465,7 @@
                 emailjs.send('service_pk6lpx5', 'template_1skgwvb', templateParams)
                     .then(function() {
                         status.className = 'lcm-form-status ok';
-                        status.textContent = `Grazie ${nome}, richiesta inviata! Ti risponderò all'indirizzo ${email}.`;
+                        status.textContent = `Grazie, richiesta inviata! Ti risponderò all'indirizzo ${email}.`;
                         form.reset();
                         if (window.gtag) gtag('event', 'lavora_con_me_submit', { tipo_richiesta: tipo });
                     })

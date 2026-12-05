@@ -162,6 +162,9 @@
         .offer-desc { color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem; margin-bottom: 18px; }
         .offer-list { list-style: none; padding: 0; margin: 0 0 20px; }
         .offer-list li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 22px; position: relative; }
+        .offer-proof { font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 16px; }
+        .offer-proof a, .lcm-hero-note a { color: var(--primary-color); }
+        .lcm-hero-note { margin-top: 16px; font-size: 0.85rem; color: var(--text-secondary); }
         .offer-list li::before { content: '✓'; position: absolute; left: 0; color: var(--primary-color); font-weight: 700; }
         .offer-for { font-size: 0.8rem; color: var(--primary-color); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
 
@@ -237,9 +240,10 @@
             <h1 class="lcm-title">Llevo la inteligencia artificial a tu centro escolar o a tu empresa</h1>
             <p class="lcm-subtitle">Nada de demos ni diapositivas genéricas. Un método práctico, probado en el aula desde 1992 como docente de apoyo y aplicado a automatizaciones reales para pymes y administración pública.</p>
             <div class="lcm-cta-group">
-                <a href="#offerte" class="btn btn-primary">Ver las ofertas</a>
-                <a href="#contatti-form" class="btn btn-secondary">Escríbeme directamente</a>
+                <a href="#contatti-form" class="btn btn-primary">Reserva 20 minutos gratis</a>
+                <a href="#offerte" class="btn btn-secondary">Ver los tres itinerarios</a>
             </div>
+            <p class="lcm-hero-note">Llamada inicial sin compromiso · respondo personalmente en 1-2 días laborables</p>
         </div>
     </section>
 
@@ -255,12 +259,11 @@
                     <div class="offer-title">Formación en IA para docentes y centros</div>
                     <div class="offer-desc">Itinerarios de formación PNRR sobre inteligencia artificial aplicada a la enseñanza, con foco en la inclusión (dificultades de aprendizaje) y en las obligaciones del plan institucional de IA introducido por la Ley de IA de la UE.</div>
                     <ul class="offer-list">
-                        <li>Talleres prácticos, no solo teoría: se sale con materiales listos para usar</li>
-                        <li>Método «Perfil del Alumno» para adaptar contenidos con IA (Gemini, NotebookLM)</li>
-                        <li>Apoyo en la redacción del plan institucional de IA del centro</li>
+                        <li>Talleres prácticos: se sale con materiales listos para usar</li>
+                        <li>Apoyo en la redacción del plan institucional de IA del centro (<a href="/es/blog/ai-act-puia-sostegno-2026.html" style="color: var(--primary-color);">obligaciones de la Ley de IA</a>)</li>
                         <li>Justificable con la bonificación italiana Carta del Docente / fondos PNRR</li>
                     </ul>
-                    <p style="font-size:0.85rem; color: var(--text-secondary); margin-bottom:16px;">Profundiza en las obligaciones de la Ley de IA y el plan institucional en mi <a href="/blog/ai-act-puia-sostegno-2026.html" style="color: var(--primary-color);">artículo dedicado</a> (en italiano).</p>
+                    <p class="offer-proof">En la práctica: el método del libro <a href="/es/libro/">«AI e DSA»</a> y el <a href="https://generatore-dsa.streamlit.app" target="_blank" rel="noopener">generador gratuito de materiales</a>, que puedes probar ya.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Solicita información para tu centro</a>
                 </div>
                 <div class="offer-card">
@@ -270,10 +273,10 @@
                     <div class="offer-desc">Auditoría de procesos repetitivos e implementación de automatizaciones reales (n8n, IA generativa) — la misma infraestructura con la que gestiono de forma autónoma varios proyectos editoriales y de redes sociales en producción cada día.</div>
                     <ul class="offer-list">
                         <li>Auditoría inicial: dónde la automatización ahorra tiempo real</li>
-                        <li>Implementación de workflows (n8n, APIs de IA, notificaciones)</li>
-                        <li>Formación del equipo para la autonomía tras la entrega</li>
+                        <li>Implementación de los workflows y formación del equipo para la autonomía</li>
                         <li>Adecuado para pymes y oficinas públicas con recursos IT limitados</li>
                     </ul>
+                    <p class="offer-proof">En la práctica: el <a href="/es/blog/caso-studio-automazione-ia-sei-mesi.html">caso de estudio</a> del sistema que gestiona cada día mis proyectos, con números y fallos reales.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Solicita una auditoría</a>
                 </div>
                 <div class="offer-card">
@@ -283,10 +286,10 @@
                     <div class="offer-desc">Pongo la inteligencia artificial en tu ordenador, no en la nube de otro. Instalo y configuro modelos de IA de código abierto que funcionan en local: cero suscripciones mensuales, cero datos enviados a servidores externos, funciona también sin conexión.</div>
                     <ul class="offer-list">
                         <li>Elección del modelo adecuado para tu hardware, incluso en PCs no muy recientes</li>
-                        <li>Configuración completa: chat, escritura, asistencia con código, todo en local</li>
-                        <li>Ideal para quienes tratan datos sensibles (despachos de abogados, médicos, asesorías): ningún dato sale de tu dispositivo</li>
-                        <li>Formación práctica para usarla de forma autónoma tras la instalación</li>
+                        <li>Chat, escritura y asistencia con código, todo en local, con formación de uso</li>
+                        <li>Ideal para quienes tratan datos sensibles (despachos de abogados, médicos, asesorías)</li>
                     </ul>
+                    <p class="offer-proof">En la práctica: mi <a href="/es/blog/ollama-locale-generatore-dsa.html">guía de IA local con Ollama</a>, la misma configuración que uso cada día.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Solicita tu IA local</a>
                 </div>
             </div>
@@ -384,13 +387,13 @@
     <!-- Form contatti -->
     <section class="lcm-form-section" id="contatti-form">
         <div class="container">
-            <h2 class="section-title">Escríbeme</h2>
-            <p class="intro-text" style="margin-bottom:0;">Respondo personalmente en 1-2 días laborables.</p>
+            <h2 class="section-title">Reserva la llamada gratuita</h2>
+            <p class="intro-text" style="margin-bottom:0;">Basta tu email y dos líneas sobre tu caso: te respondo en 1-2 días laborables para fijar 20 minutos, sin compromiso.</p>
             <div class="lcm-form-box">
                 <form id="lcm-contact-form">
                     <div class="lcm-form-row">
-                        <label for="lcm-tipo">Tipo de solicitud</label>
-                        <select id="lcm-tipo" name="tipo" required>
+                        <label for="lcm-tipo">Tipo de solicitud (opcional)</label>
+                        <select id="lcm-tipo" name="tipo">
                             <option value="">Selecciona...</option>
                             <option value="Formación para mi centro">Formación para mi centro escolar</option>
                             <option value="Consultoría pymes/AP">Consultoría de IA para mi empresa/administración pública</option>
@@ -399,8 +402,8 @@
                         </select>
                     </div>
                     <div class="lcm-form-row">
-                        <label for="lcm-nome">Nombre</label>
-                        <input type="text" id="lcm-nome" name="nome" required>
+                        <label for="lcm-nome">Nombre (opcional)</label>
+                        <input type="text" id="lcm-nome" name="nome">
                     </div>
                     <div class="lcm-form-row">
                         <label for="lcm-email">Email</label>
@@ -411,10 +414,10 @@
                         <input type="tel" id="lcm-telefono" name="telefono">
                     </div>
                     <div class="lcm-form-row">
-                        <label for="lcm-messaggio">Tu contexto y qué buscas</label>
+                        <label for="lcm-messaggio">¿Qué necesitas?</label>
                         <textarea id="lcm-messaggio" name="messaggio" required minlength="10"></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary" id="lcm-submit-btn">Enviar solicitud</button>
+                    <button type="submit" class="btn btn-primary" id="lcm-submit-btn">Reservar la llamada</button>
                     <div class="lcm-form-status" id="lcm-form-status"></div>
                 </form>
                 <p class="lcm-privacy">Tus datos se usan solo para responderte. Sin newsletter automática, sin compartir con terceros.</p>
@@ -441,8 +444,8 @@
                 status.className = 'lcm-form-status';
                 status.textContent = 'Enviando...';
 
-                const tipo = document.getElementById('lcm-tipo').value;
-                const nome = document.getElementById('lcm-nome').value;
+                const tipo = document.getElementById('lcm-tipo').value || 'No especificado';
+                const nome = document.getElementById('lcm-nome').value.trim() || 'Visitante';
                 const email = document.getElementById('lcm-email').value;
                 const telefono = document.getElementById('lcm-telefono').value || 'No proporcionado';
                 const messaggio = document.getElementById('lcm-messaggio').value;
@@ -462,7 +465,7 @@
                 emailjs.send('service_pk6lpx5', 'template_1skgwvb', templateParams)
                     .then(function() {
                         status.className = 'lcm-form-status ok';
-                        status.textContent = `Gracias ${nome}, ¡solicitud enviada! Te responderé a ${email}.`;
+                        status.textContent = `Gracias, ¡solicitud enviada! Te responderé a ${email}.`;
                         form.reset();
                         if (window.gtag) gtag('event', 'lavora_con_me_submit', { tipo_richiesta: tipo });
                     })

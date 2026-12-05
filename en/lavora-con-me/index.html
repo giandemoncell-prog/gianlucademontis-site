@@ -162,6 +162,9 @@
         .offer-desc { color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem; margin-bottom: 18px; }
         .offer-list { list-style: none; padding: 0; margin: 0 0 20px; }
         .offer-list li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 22px; position: relative; }
+        .offer-proof { font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 16px; }
+        .offer-proof a, .lcm-hero-note a { color: var(--primary-color); }
+        .lcm-hero-note { margin-top: 16px; font-size: 0.85rem; color: var(--text-secondary); }
         .offer-list li::before { content: '✓'; position: absolute; left: 0; color: var(--primary-color); font-weight: 700; }
         .offer-for { font-size: 0.8rem; color: var(--primary-color); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
 
@@ -237,9 +240,10 @@
             <h1 class="lcm-title">I bring artificial intelligence into your school or your business</h1>
             <p class="lcm-subtitle">No demos, no generic slides. A practical method, tested in the classroom since 1992 as a special education teacher and applied to real automations for SMEs and public administration.</p>
             <div class="lcm-cta-group">
-                <a href="#offerte" class="btn btn-primary">See the offers</a>
-                <a href="#contatti-form" class="btn btn-secondary">Write to me directly</a>
+                <a href="#contatti-form" class="btn btn-primary">Book 20 free minutes</a>
+                <a href="#offerte" class="btn btn-secondary">See the three paths</a>
             </div>
+            <p class="lcm-hero-note">Free intro call, no commitment · I personally reply within 1-2 business days</p>
         </div>
     </section>
 
@@ -255,12 +259,11 @@
                     <div class="offer-title">AI training for teachers and institutions</div>
                     <div class="offer-desc">PNRR training courses on artificial intelligence applied to teaching, focused on inclusion (learning disabilities) and on the obligations of the institutional AI plan introduced by the EU AI Act.</div>
                     <ul class="offer-list">
-                        <li>Hands-on workshops, not just theory: you leave with ready-to-use materials</li>
-                        <li>"Student Profile" method to adapt content with AI (Gemini, NotebookLM)</li>
-                        <li>Support drafting your school's institutional AI plan</li>
+                        <li>Hands-on workshops: you leave with ready-to-use materials</li>
+                        <li>Support drafting your school's institutional AI plan (<a href="/en/blog/ai-act-puia-sostegno-2026.html" style="color: var(--primary-color);">AI Act obligations</a>)</li>
                         <li>Can be reported against the Italian teacher bonus / PNRR funds</li>
                     </ul>
-                    <p style="font-size:0.85rem; color: var(--text-secondary); margin-bottom:16px;">Read more about the AI Act and institutional AI plan obligations in my <a href="/blog/ai-act-puia-sostegno-2026.html" style="color: var(--primary-color);">dedicated article</a> (in Italian).</p>
+                    <p class="offer-proof">In practice: the method from the book <a href="/en/libro/">"AI e DSA"</a> and the <a href="https://generatore-dsa.streamlit.app" target="_blank" rel="noopener">free materials generator</a>, which you can try right now.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Request info for your school</a>
                 </div>
                 <div class="offer-card">
@@ -270,10 +273,10 @@
                     <div class="offer-desc">Audit of repetitive processes and implementation of real automations (n8n, generative AI) — the same infrastructure I use to independently run several editorial and social media projects in production every day.</div>
                     <ul class="offer-list">
                         <li>Initial audit: where automation saves real time</li>
-                        <li>Workflow implementation (n8n, AI APIs, notifications)</li>
-                        <li>Team training for independence after delivery</li>
+                        <li>Workflow implementation and team training for independence</li>
                         <li>Suited to SMEs and public offices with limited IT resources</li>
                     </ul>
+                    <p class="offer-proof">In practice: the <a href="/en/blog/caso-studio-automazione-ia-sei-mesi.html">case study</a> of the system that runs my projects every day, with real numbers and real failures.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Request an audit</a>
                 </div>
                 <div class="offer-card">
@@ -283,10 +286,10 @@
                     <div class="offer-desc">I put artificial intelligence on your computer, not on someone else's cloud. I install and configure open-source AI models that run locally: zero monthly subscriptions, zero data sent to external servers, works offline too.</div>
                     <ul class="offer-list">
                         <li>Choosing the right model for your hardware, even older PCs</li>
-                        <li>Full setup: chat, writing, coding assistance, all local</li>
-                        <li>Ideal for handling sensitive data (law firms, doctors, accountants): no data leaves your device</li>
-                        <li>Hands-on training to use it independently after installation</li>
+                        <li>Chat, writing and coding assistance, all local, with training to use it</li>
+                        <li>Ideal for handling sensitive data (law firms, doctors, accountants)</li>
                     </ul>
+                    <p class="offer-proof">In practice: my <a href="/en/blog/ollama-locale-generatore-dsa.html">guide to local AI with Ollama</a>, the same setup I use every day.</p>
                     <a href="#contatti-form" class="btn btn-secondary">Request your local AI</a>
                 </div>
             </div>
@@ -384,13 +387,13 @@
     <!-- Form contatti -->
     <section class="lcm-form-section" id="contatti-form">
         <div class="container">
-            <h2 class="section-title">Write to me</h2>
-            <p class="intro-text" style="margin-bottom:0;">I personally reply within 1-2 business days.</p>
+            <h2 class="section-title">Book the free call</h2>
+            <p class="intro-text" style="margin-bottom:0;">Just your email and a couple of lines about your case: I reply within 1-2 business days to set up 20 minutes, no commitment.</p>
             <div class="lcm-form-box">
                 <form id="lcm-contact-form">
                     <div class="lcm-form-row">
-                        <label for="lcm-tipo">Type of request</label>
-                        <select id="lcm-tipo" name="tipo" required>
+                        <label for="lcm-tipo">Type of request (optional)</label>
+                        <select id="lcm-tipo" name="tipo">
                             <option value="">Select...</option>
                             <option value="Training for my school">Training for my school</option>
                             <option value="AI consulting for my business/PA">AI consulting for my business/public administration</option>
@@ -399,8 +402,8 @@
                         </select>
                     </div>
                     <div class="lcm-form-row">
-                        <label for="lcm-nome">Name</label>
-                        <input type="text" id="lcm-nome" name="nome" required>
+                        <label for="lcm-nome">Name (optional)</label>
+                        <input type="text" id="lcm-nome" name="nome">
                     </div>
                     <div class="lcm-form-row">
                         <label for="lcm-email">Email</label>
@@ -411,10 +414,10 @@
                         <input type="tel" id="lcm-telefono" name="telefono">
                     </div>
                     <div class="lcm-form-row">
-                        <label for="lcm-messaggio">Your context and what you're looking for</label>
+                        <label for="lcm-messaggio">What do you need?</label>
                         <textarea id="lcm-messaggio" name="messaggio" required minlength="10"></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary" id="lcm-submit-btn">Send request</button>
+                    <button type="submit" class="btn btn-primary" id="lcm-submit-btn">Book the call</button>
                     <div class="lcm-form-status" id="lcm-form-status"></div>
                 </form>
                 <p class="lcm-privacy">Your data is only used to reply to you. No automatic newsletter, no sharing with third parties.</p>
@@ -441,8 +444,8 @@
                 status.className = 'lcm-form-status';
                 status.textContent = 'Sending...';
 
-                const tipo = document.getElementById('lcm-tipo').value;
-                const nome = document.getElementById('lcm-nome').value;
+                const tipo = document.getElementById('lcm-tipo').value || 'Not specified';
+                const nome = document.getElementById('lcm-nome').value.trim() || 'Visitor';
                 const email = document.getElementById('lcm-email').value;
                 const telefono = document.getElementById('lcm-telefono').value || 'Not provided';
                 const messaggio = document.getElementById('lcm-messaggio').value;
@@ -462,7 +465,7 @@
                 emailjs.send('service_pk6lpx5', 'template_1skgwvb', templateParams)
                     .then(function() {
                         status.className = 'lcm-form-status ok';
-                        status.textContent = `Thanks ${nome}, request sent! I'll reply to ${email}.`;
+                        status.textContent = `Thanks, request sent! I'll reply to ${email}.`;
                         form.reset();
                         if (window.gtag) gtag('event', 'lavora_con_me_submit', { tipo_richiesta: tipo });
                     })
