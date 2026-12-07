@@ -78,6 +78,7 @@
             <p>Lascia la tua email: ricevi il PDF subito e un avviso quando esce il libro completo (93 schede, 6 sezioni). Niente spam, ti cancelli con un clic.</p>
             <form class="sg-form" id="sg-form" action="https://n8n.gianlucademontis.xyz/webhook/newsletter-signup" method="post">
                 <input type="email" name="email" placeholder="La tua email" required>
+                <input type="hidden" name="fonte" value="schede">
                 <button type="submit">Scarica gratis →</button>
             </form>
             <p id="sg-status" style="font-size: 0.85rem; margin: 10px 0 0; min-height: 1.2em;"></p>
@@ -102,7 +103,8 @@
             var status = document.getElementById('sg-status');
             form.addEventListener('submit', function (e) {
                 e.preventDefault();
-                // Stessa lista MailerLite del sito. I campi anti-bot «website» e «t» li aggiunge nav.js
+                // «fonte=schede»: il webhook n8n mette l'iscritto nel gruppo MailerLite «Schede gratis libro 3» (7/12/2026),
+                // non in «Lead Magnet DSA» (che manda le email del libro 1). I campi anti-bot «website» e «t» li aggiunge nav.js
                 // (il webhook scarta i POST senza «t»), quindi si invia tutto il form, non solo l'email.
                 fetch(form.action, {
                     method: 'POST',
