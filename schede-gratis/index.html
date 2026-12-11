@@ -106,16 +106,30 @@
                 // «fonte=schede»: il webhook n8n mette l'iscritto nel gruppo MailerLite «Schede gratis libro 3» (7/12/2026),
                 // non in «Lead Magnet DSA» (che manda le email del libro 1). I campi anti-bot «website» e «t» li aggiunge nav.js
                 // (il webhook scarta i POST senza «t»), quindi si invia tutto il form, non solo l'email.
+                // Il PDF si apre solo dopo l'invio (o dopo 6 s): aprirlo subito cambiava pagina e poteva annullare la richiesta.
+                var bottone = form.querySelector('button');
+                var aperto = false;
+                bottone.disabled = true;
+                status.textContent = 'Un momento...';
+                status.style.color = '';
+                function apriPdf(messaggio) {
+                    if (aperto) return;
+                    aperto = true;
+                    if (window.gtag) gtag('event', 'lead_magnet_download', { content: 'schede-operative-secondaria' });
+                    status.textContent = messaggio;
+                    status.style.color = '#4ade80';
+                    bottone.disabled = false;
+                    window.location.href = '/assets/schede-operative-secondaria-gratis.pdf';
+                }
+                setTimeout(function () { apriPdf('Download in corso...'); }, 6000);
                 fetch(form.action, {
                     method: 'POST',
                     mode: 'no-cors',
+                    keepalive: true,
                     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                     body: new URLSearchParams(new FormData(form)).toString()
-                }).catch(function () {});
-                if (window.gtag) gtag('event', 'lead_magnet_download', { content: 'schede-operative-secondaria' });
-                status.textContent = 'Iscrizione registrata — download in corso...';
-                status.style.color = '#4ade80';
-                window.location.href = '/assets/schede-operative-secondaria-gratis.pdf';
+                }).then(function () { apriPdf('Iscrizione inviata — download in corso...'); },
+                        function () { apriPdf('Download in corso...'); });
             });
         })();
     </script>
