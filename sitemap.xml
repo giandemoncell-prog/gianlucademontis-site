@@ -1028,9 +1028,33 @@
   </url>
   <url>
     <loc>https://gianlucademontis.xyz/privacy/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gianlucademontis.xyz/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gianlucademontis.xyz/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gianlucademontis.xyz/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gianlucademontis.xyz/privacy/"/>
+  </url>
+  <url>
+    <loc>https://gianlucademontis.xyz/en/privacy/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gianlucademontis.xyz/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gianlucademontis.xyz/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gianlucademontis.xyz/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gianlucademontis.xyz/privacy/"/>
+  </url>
+  <url>
+    <loc>https://gianlucademontis.xyz/es/privacy/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gianlucademontis.xyz/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gianlucademontis.xyz/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gianlucademontis.xyz/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gianlucademontis.xyz/privacy/"/>
   </url>
   <url>
     <loc>https://gianlucademontis.xyz/blog/architetti-del-futuro-ia-governo-locale-quartu.html</loc>

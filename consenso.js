@@ -31,14 +31,14 @@
     }
 
     // Testi del banner nella lingua della pagina (<html lang>, poi percorso /en/ /es/), italiano di base.
-    // La pagina /privacy/ esiste solo in italiano: nelle altre lingue il link lo dice.
+    // L'informativa esiste in tre lingue: /privacy/, /en/privacy/, /es/privacy/.
     var TESTI = {
         it: { msg: 'Uso Google Analytics per contare le visite in forma aggregata. Si attiva solo se accetti.',
               link: 'Privacy e cookie', no: 'Rifiuta', si: 'Accetta', aria: 'Consenso ai cookie' },
         en: { msg: 'I use Google Analytics to count visits in aggregate form. It only runs if you accept.',
-              link: 'Privacy and cookies (in Italian)', no: 'Decline', si: 'Accept', aria: 'Cookie consent' },
+              link: 'Privacy and cookies', no: 'Decline', si: 'Accept', aria: 'Cookie consent' },
         es: { msg: 'Uso Google Analytics para contar las visitas de forma agregada. Solo se activa si aceptas.',
-              link: 'Privacidad y cookies (en italiano)', no: 'Rechazar', si: 'Aceptar', aria: 'Consentimiento de cookies' }
+              link: 'Privacidad y cookies', no: 'Rechazar', si: 'Aceptar', aria: 'Consentimiento de cookies' }
     };
     function lingua() {
         var l = ((document.documentElement && document.documentElement.lang) || '').slice(0, 2).toLowerCase();
@@ -61,7 +61,7 @@
         b.setAttribute('aria-label', t.aria);
         b.innerHTML =
             '<p>' + t.msg + ' ' +
-            '<a href="/privacy/">' + t.link + '</a></p>' +
+            '<a href="' + (lingua() === 'it' ? '' : '/' + lingua()) + '/privacy/">' + t.link + '</a></p>' +
             '<div><button type="button" data-v="no">' + t.no + '</button>' +
             '<button type="button" data-v="si">' + t.si + '</button></div>';
         var st = document.createElement('style');
